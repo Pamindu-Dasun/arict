@@ -1,5 +1,6 @@
 import { NavLink, Outlet } from 'react-router-dom';
 import { useState } from 'react';
+import arictLogo from '../assets/ARICT.png';
 
 const navItems = [
   { label: 'Home', to: '/' },
@@ -17,7 +18,9 @@ export default function SiteLayout() {
     <div className="site-shell">
       <header className="topbar">
         <div className="brand-row">
-          <div className='brand-image'><img src='/src/assets/ARICT.png' alt="ARICT logo" /></div>
+          <div className="brand-image">
+            <img src={arictLogo} alt="ARICT logo" />
+          </div>
         </div>
 
         <button
